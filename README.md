@@ -1,12 +1,8 @@
 # Fedora ThinkPad Hyprland Dotfiles
 
-A public-ready dotfiles collection and desktop rice for **Fedora 45 + Hyprland 0.57** on a ThinkPad.
+A dotfiles collection and desktop rice for **Fedora 45 + Hyprland 0.57** on a ThinkPad.
 
 Based on [`binnewbs/arch-hyprland`](https://github.com/binnewbs/arch-hyprland), adapted for Fedora, with TrackPoint/touchpad tuning, ThinkPad media keys, a cherry-blossom + TrackPoint-red palette, and a lighter startup.
-
-## Screenshots
-
-Captured at 1920x1200 on workspace 3.
 
 ### Terminal open
 
@@ -76,11 +72,3 @@ sudo dnf install hyprland hyprlock hypridle waybar swww swaync rofi kitty \
 ```
 
 Oh My Zsh and the JetBrains Mono Nerd Font are installed separately. Any Nerd Font with the required glyphs should work.
-
-## Fedora / ThinkPad notes
-
-- Display manager: `ly@tty2.service` is enabled; SDDM is not installed.
-- Fingerprint: enroll with `fprintd-enroll`. PAM is configured with `pam_fprintd.so` for Ly and hyprlock where supported.
-- Battery: `system/thinkpad-battery-thresholds.service` is a reference copy of the active 75/80 threshold service.
-- Power: TLP and TLP-PD are enabled; tuned is intentionally not used because they conflict.
-- Startup: Waybar, wallpaper, and the polkit agent start immediately; `nm-applet`, `swaync`, and `hypridle` are deferred by 3–5 seconds.
